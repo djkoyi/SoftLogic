@@ -1,0 +1,30 @@
+Esquema de la Aplicación
+
+1 - Tablas
+
+2 - DataSetSeguridad
+	* Agregar las tablas
+	* Crear manualmente los TableAdapters para:
+		+ ModulosDisponibles
+		+ ModulosAsignados
+
+3 - RibbonFormPrincipal
+	* BarButtonItem
+		+ Caption (Texto del botón)
+		+ LargeGlyph (Icono del botón)
+		+ Tag (En este caso: Id del módulo en la tabla módulos)
+
+4 - Formulario de Usuarios (FormUsuarios)
+	* Listado de Usuarios
+	* Botón Agregar nuevo usuario
+
+5 - Formulario para Agregar/Editar usuario (FormGestionarUsuario)
+6 - Formulario para gestionar los permisos
+7 - Formulario de Inicio de sesión (FormLogin)
+
+8 - Agregar un módulo al proyecto (Module1)
+	* Public Sub Main()[Para arrancar la aplicación - Deshabilitar (Enabled application framework)]
+	* Public Structure Usuario
+	* Public Funcion para cifrar la contraseña
+
+9 - Procedimientos para aplicar los permisos en el RibbonFormPrincipal (Pendiente)

@@ -1,0 +1,957 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{389682F1-1A87-4AC0-A280-6BE9F8465AAA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>Clinica</RootNamespace>
+    <AssemblyName>Clinica</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <TargetFrameworkVersion>v4.6</TargetFrameworkVersion>
+    <IsWebBootstrapper>true</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>C:\Users\franklrodriguez\Desktop\WebSite\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Web</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <InstallUrl>http://rocosingenieria.com/WEB/</InstallUrl>
+    <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
+    <WebPage>publish.htm</WebPage>
+    <TrustUrlParameters>true</TrustUrlParameters>
+    <ApplicationRevision>2</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>true</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <BootstrapperComponentsUrl>https://download.microsoft.com/download/1/6/7/167F0D79-9317-48AE-AEDB-17120579F8E2/NDP451-KB2858728-x86-x64-AllOS-ENU.exe</BootstrapperComponentsUrl>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Clinica.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+    <CodeAnalysisIgnoreGeneratedCode>true</CodeAnalysisIgnoreGeneratedCode>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Clinica.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>1BCEAFFA93CC0EC9C6B8A11F955BDDD243301256</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Clinica_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>Internet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestTimestampUrl>
+    </ManifestTimestampUrl>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <DelaySign>false</DelaySign>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>dental_3oL_1.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <OutputPath>bin\Debug\</OutputPath>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <OutputPath>bin\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Design, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DevComponents.DotNetBar2, Version=11.3.0.0, Culture=neutral, PublicKeyToken=c39c3242a43eee2b, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.BonusSkins.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.ExpressApp.Scheduler.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.ExpressApp.Scheduler.Win.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.ExpressApp.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.ExpressApp.Win.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Persistent.Base.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.TreeMap.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v19.1.Reporting.Extensions, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeMap.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v19.1.Win, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.DataAccess.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v19.1.UI, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Map.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Pdf.v19.1.Drawing, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v19.1.Export, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Printing.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Office.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.SpellChecker.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Xpo.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v19.1.UI, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v19.1.Wizard, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGauges.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v19.1.Win, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraMap.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraNavBar.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPdfViewer.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPivotGrid.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v19.1.Core, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Utils.v19.1.UI, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v19.1.Extensions, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraRichEdit.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraSpellChecker.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v19.1, Version=19.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="FlashControlV71, Version=1.0.3187.32366, Culture=neutral, PublicKeyToken=692fbea5521e1304" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Datasets\DataSetSeguridad.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DataSetSeguridad.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Datasets\DataSetSeguridad.vb">
+      <DependentUpon>DataSetSeguridad.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Datasets\INFORMES.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>INFORMES.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Datasets\INFORMES.vb">
+      <DependentUpon>INFORMES.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Odontograma\FrmDiente.Designer.vb">
+      <DependentUpon>FrmDiente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Odontograma\FrmDiente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Odontograma\FrmPlantilla.Designer.vb">
+      <DependentUpon>FrmPlantilla.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Odontograma\FrmPlantilla.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Clientes.Designer.vb">
+      <DependentUpon>Clientes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Clientes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Costo.Designer.vb">
+      <DependentUpon>Costo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Costo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Formulario.Designer.vb">
+      <DependentUpon>Formulario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Formulario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Historial Clinico.Designer.vb">
+      <DependentUpon>Historial Clinico.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Historial Clinico.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Motivo Principal de la Consulta.Designer.vb">
+      <DependentUpon>Motivo Principal de la Consulta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Motivo Principal de la Consulta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Seguimiento_Citas.Designer.vb">
+      <DependentUpon>Seguimiento_Citas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\Seguimiento_Citas.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\tratamientos.Designer.vb">
+      <DependentUpon>tratamientos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Formulario de aplicativo\Ventanas\tratamientos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormGestionarUsuario.Designer.vb">
+      <DependentUpon>FormGestionarUsuario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormGestionarUsuario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormLogin.Designer.vb">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormGestionarPermisos.Designer.vb">
+      <DependentUpon>FormGestionarPermisos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormGestionarPermisos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormPermisos.Designer.vb">
+      <DependentUpon>FormPermisos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormPermisos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormUsuarios.Designer.vb">
+      <DependentUpon>FormUsuarios.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\FormUsuarios.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Logica de Seguridad\SplashScreen1.Designer.vb">
+      <DependentUpon>SplashScreen1.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\SplashScreen1.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Modulos de aplicativo\capas globales\DestinoPersonalizado.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\globalCXN.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\MODULOS.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\NombreUserLoginWin.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\PruebaDeConexion.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\RutasDeAccesos.vb" />
+    <Compile Include="Modulos de aplicativo\capas globales\SesionIniciada.vb" />
+    <Compile Include="Modulos de aplicativo\capas\claseNegocio.vb" />
+    <Compile Include="Modulos de aplicativo\capas\gDatos.vb" />
+    <Compile Include="Modulos de aplicativo\conexion\conexion.vb" />
+    <Compile Include="Modulos de aplicativo\PiezaDental.vb" />
+    <Compile Include="Modulos de aplicativo\region.vb" />
+    <Compile Include="Modulos\Module1.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Logica de Seguridad\RibbonFormPrincipal.Designer.vb">
+      <DependentUpon>RibbonFormPrincipal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Logica de Seguridad\RibbonFormPrincipal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\cobros.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>cobros.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\imprimir Informe.Designer.vb">
+      <DependentUpon>imprimir Informe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\imprimir Informe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reportes\Informe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Informe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Formulario de aplicativo\Odontograma\FrmDiente.resx">
+      <DependentUpon>FrmDiente.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Odontograma\FrmPlantilla.resx">
+      <DependentUpon>FrmPlantilla.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Clientes.resx">
+      <DependentUpon>Clientes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Costo.resx">
+      <DependentUpon>Costo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Formulario.resx">
+      <DependentUpon>Formulario.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Historial Clinico.resx">
+      <DependentUpon>Historial Clinico.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Motivo Principal de la Consulta.resx">
+      <DependentUpon>Motivo Principal de la Consulta.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\Seguimiento_Citas.resx">
+      <DependentUpon>Seguimiento_Citas.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Formulario de aplicativo\Ventanas\tratamientos.resx">
+      <DependentUpon>tratamientos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\FormGestionarUsuario.resx">
+      <DependentUpon>FormGestionarUsuario.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\FormLogin.resx">
+      <DependentUpon>FormLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\FormGestionarPermisos.resx">
+      <DependentUpon>FormGestionarPermisos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\FormPermisos.resx">
+      <DependentUpon>FormPermisos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\FormUsuarios.resx">
+      <DependentUpon>FormUsuarios.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\SplashScreen1.resx">
+      <DependentUpon>SplashScreen1.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Logica de Seguridad\RibbonFormPrincipal.resx">
+      <DependentUpon>RibbonFormPrincipal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\cobros.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>cobros.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\imprimir Informe.resx">
+      <DependentUpon>imprimir Informe.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Informe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Informe.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="Clinica_TemporaryKey.pfx" />
+    <None Include="Datasets\DataSetSeguridad.xsc">
+      <DependentUpon>DataSetSeguridad.xsd</DependentUpon>
+    </None>
+    <None Include="Datasets\DataSetSeguridad.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DataSetSeguridad.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Datasets\DataSetSeguridad.xss">
+      <DependentUpon>DataSetSeguridad.xsd</DependentUpon>
+    </None>
+    <None Include="Datasets\INFORMES.xsc">
+      <DependentUpon>INFORMES.xsd</DependentUpon>
+    </None>
+    <None Include="Datasets\INFORMES.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>INFORMES.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Datasets\INFORMES.xss">
+      <DependentUpon>INFORMES.xsd</DependentUpon>
+    </None>
+    <None Include="Diccionario\es_ANY.aff">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Diccionario\es_ANY.dic">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cash_register.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\document_prepare.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\page_white_text.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\education.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_turn_left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money_delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money_bag.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_view_month.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bricks.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ipod_cast.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ipod_sound.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\text_align_justity.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_go.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hand_point.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hand_point_180.png" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5 %28x86 y x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="SAP.CrystalReports14.NET.2.0">
+      <Visible>False</Visible>
+      <ProductName>SAP Crystal Reports Runtime Engine for .NET Framework</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cross.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add user group man man_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add user male_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\average math_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonHot.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonHotBlack.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonNormal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonNormalBlack.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonPressed.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlankStartButtonPressedBlack.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BlueBackstageBgImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\caja_seguro_social_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar 15_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cancel_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cancel-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\card payment_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check book_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\checked user male_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\check-mart-clipart-1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\coin_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\compare_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conference_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conference_32px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conference_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit property_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit_24px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exit_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\f.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\forgot password_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GreenBackstage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\guest male_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Help.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Info.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iqzd-sfo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\list_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_true.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login_true1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\login2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\magazine_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MagentaBackstage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money bag_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\more_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\new resume template_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NewDocument.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\news_24px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ok_24px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ok_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ok_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\online money transfer_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Open.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OpenDocument.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Options.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Options2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\OrangeBackstage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\paste as text_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Plus_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Print.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\print_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\process_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ReflectionImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\refresh shield_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\renew subscription_52px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reset_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\return-for-refund.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\returns.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonCalligraphy1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonCalligraphy2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonCircleAndStripes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonCircuit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonClouds.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonDoodleCircles.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonDoodleDiamonds.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonGeometry.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonLunchBox.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonSchoolStuff.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonSpring.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonStars.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonStraws.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonTreeRings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RibbonUnderwater.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\save as_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search property_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search property_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_50px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\security checked_96px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\set as resume_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\set as resume_64px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Share.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shutdown_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\shutdown_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\split vertical_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StartButtonImage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tasklist_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\timetable_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\timetable_32px1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transaction_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\transfer between users_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user credentials_100px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user groups_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user groups_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\verified account_64px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Warning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\width_48px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\width_50px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\xbox x_32px.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="dental_3oL_1.ico" />
+    <Content Include="Diccionario\alfabeto.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\Sin título-1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
